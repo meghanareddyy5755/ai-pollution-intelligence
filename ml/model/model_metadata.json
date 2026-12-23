@@ -1,0 +1,266 @@
+{
+  "trained_at": "2026-12-23T12:59:21.170216+00:00",
+  "xgboost_available": true,
+  "dataset_source": "synthetic-fallback",
+  "is_synthetic_pm25": true,
+  "train_rows": 9184,
+  "test_rows": 2304,
+  "split_strategy": "chronological_80_20",
+  "split_cutoff_timestamp": "2026-12-17 11:30:00+00:00",
+  "features": {
+    "base": [
+      "temperature_c",
+      "humidity_pct",
+      "wind_speed_kmh",
+      "wind_direction_deg",
+      "wind_sin",
+      "wind_cos",
+      "traffic_multiplier",
+      "hour",
+      "hour_sin",
+      "hour_cos",
+      "day_of_week",
+      "is_weekend",
+      "lat",
+      "lon",
+      "pm25_lag_1",
+      "pm25_lag_2",
+      "pm25_lag_3",
+      "pm25_rolling_mean_3",
+      "pm25_change_rate",
+      "ventilation_index",
+      "traffic_wind_ratio"
+    ],
+    "forecast_deltas": [
+      "temp_delta",
+      "humidity_delta",
+      "wind_speed_delta",
+      "traffic_delta"
+    ],
+    "horizon": [
+      "temperature_c",
+      "humidity_pct",
+      "wind_speed_kmh",
+      "wind_direction_deg",
+      "wind_sin",
+      "wind_cos",
+      "traffic_multiplier",
+      "hour",
+      "hour_sin",
+      "hour_cos",
+      "day_of_week",
+      "is_weekend",
+      "lat",
+      "lon",
+      "pm25_lag_1",
+      "pm25_lag_2",
+      "pm25_lag_3",
+      "pm25_rolling_mean_3",
+      "pm25_change_rate",
+      "ventilation_index",
+      "traffic_wind_ratio",
+      "temp_delta",
+      "humidity_delta",
+      "wind_speed_delta",
+      "traffic_delta"
+    ],
+    "fallback": [
+      "temperature_c",
+      "humidity_pct",
+      "wind_speed_kmh",
+      "wind_direction_deg",
+      "wind_sin",
+      "wind_cos",
+      "traffic_multiplier",
+      "hour",
+      "hour_sin",
+      "hour_cos",
+      "day_of_week",
+      "is_weekend",
+      "lat",
+      "lon",
+      "ventilation_index",
+      "traffic_wind_ratio"
+    ]
+  },
+  "horizons": {
+    "current": {
+      "selected_model": "xgboost",
+      "selected_metrics": {
+        "mae": 1.886,
+        "rmse": 2.348,
+        "r2": 0.9899
+      },
+      "baseline_metrics": {
+        "mae": 2.888,
+        "rmse": 3.641,
+        "r2": 0.9758
+      },
+      "all_candidates": {
+        "persistence_baseline": {
+          "mae": 2.888,
+          "rmse": 3.641,
+          "r2": 0.9758
+        },
+        "random_forest": {
+          "mae": 1.982,
+          "rmse": 2.489,
+          "r2": 0.9887
+        },
+        "xgboost": {
+          "mae": 1.886,
+          "rmse": 2.348,
+          "r2": 0.9899
+        }
+      },
+      "improvement_over_baseline_mae": 1.002,
+      "top_features": {
+        "pm25_lag_1": 0.6026,
+        "pm25_rolling_mean_3": 0.3418,
+        "hour": 0.0122,
+        "pm25_lag_2": 0.0105,
+        "hour_sin": 0.0095,
+        "hour_cos": 0.0069,
+        "traffic_multiplier": 0.0024,
+        "pm25_change_rate": 0.0021,
+        "traffic_wind_ratio": 0.002,
+        "lon": 0.0015
+      }
+    },
+    "30m": {
+      "selected_model": "xgboost",
+      "selected_metrics": {
+        "mae": 2.562,
+        "rmse": 3.202,
+        "r2": 0.9813
+      },
+      "baseline_metrics": {
+        "mae": 2.891,
+        "rmse": 3.646,
+        "r2": 0.9757
+      },
+      "all_candidates": {
+        "persistence_baseline": {
+          "mae": 2.891,
+          "rmse": 3.646,
+          "r2": 0.9757
+        },
+        "random_forest": {
+          "mae": 2.718,
+          "rmse": 3.415,
+          "r2": 0.9787
+        },
+        "xgboost": {
+          "mae": 2.562,
+          "rmse": 3.202,
+          "r2": 0.9813
+        }
+      },
+      "improvement_over_baseline_mae": 0.329,
+      "top_features": {
+        "pm25_rolling_mean_3": 0.4547,
+        "pm25_lag_1": 0.4097,
+        "hour_sin": 0.0491,
+        "hour": 0.0354,
+        "hour_cos": 0.0163,
+        "traffic_multiplier": 0.0045,
+        "pm25_change_rate": 0.0039,
+        "traffic_wind_ratio": 0.0037,
+        "lon": 0.0027,
+        "lat": 0.002
+      }
+    },
+    "60m": {
+      "selected_model": "xgboost",
+      "selected_metrics": {
+        "mae": 3.072,
+        "rmse": 3.83,
+        "r2": 0.9732
+      },
+      "baseline_metrics": {
+        "mae": 5.027,
+        "rmse": 6.309,
+        "r2": 0.9272
+      },
+      "all_candidates": {
+        "persistence_baseline": {
+          "mae": 5.027,
+          "rmse": 6.309,
+          "r2": 0.9272
+        },
+        "random_forest": {
+          "mae": 3.276,
+          "rmse": 4.1,
+          "r2": 0.9693
+        },
+        "xgboost": {
+          "mae": 3.072,
+          "rmse": 3.83,
+          "r2": 0.9732
+        }
+      },
+      "improvement_over_baseline_mae": 1.955,
+      "top_features": {
+        "pm25_lag_1": 0.3736,
+        "pm25_rolling_mean_3": 0.3709,
+        "hour_sin": 0.1301,
+        "hour_cos": 0.0359,
+        "hour": 0.0346,
+        "traffic_multiplier": 0.009,
+        "traffic_wind_ratio": 0.0054,
+        "lon": 0.0047,
+        "wind_speed_delta": 0.0043,
+        "pm25_lag_2": 0.0038
+      }
+    },
+    "fallback_no_history": {
+      "selected_model": "random_forest",
+      "selected_metrics": {
+        "mae": 6.213,
+        "rmse": 7.649,
+        "r2": 0.8928
+      },
+      "baseline_metrics": {
+        "mae": 19.449,
+        "rmse": 23.437,
+        "r2": -0.0062
+      },
+      "all_candidates": {
+        "persistence_baseline": {
+          "mae": 19.449,
+          "rmse": 23.437,
+          "r2": -0.0062
+        },
+        "random_forest": {
+          "mae": 6.213,
+          "rmse": 7.649,
+          "r2": 0.8928
+        },
+        "xgboost": {
+          "mae": 6.603,
+          "rmse": 8.039,
+          "r2": 0.8816
+        }
+      },
+      "improvement_over_baseline_mae": 13.236,
+      "top_features": {
+        "wind_speed_kmh": 0.5578,
+        "lat": 0.0989,
+        "lon": 0.0848,
+        "hour": 0.0694,
+        "traffic_wind_ratio": 0.0524,
+        "ventilation_index": 0.0322,
+        "hour_sin": 0.0205,
+        "wind_sin": 0.013,
+        "hour_cos": 0.0128,
+        "day_of_week": 0.0118
+      }
+    }
+  },
+  "selected_models": {
+    "current": "xgboost",
+    "30m": "xgboost",
+    "60m": "xgboost",
+    "fallback_no_history": "random_forest"
+  }
+}

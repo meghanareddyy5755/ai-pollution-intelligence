@@ -1,0 +1,10 @@
+{
+  "dataset_source": "synthetic-fallback",
+  "is_synthetic_pm25": true,
+  "num_rows": 11528,
+  "num_stations": 8,
+  "start_timestamp": "2026-11-23 12:00:00+00:00",
+  "end_timestamp": "2026-12-23 12:00:00+00:00",
+  "generated_at": "2026-12-23T12:58:44.455176+00:00",
+  "path": "C:\\Users\\megha\\OneDrive\\Documents\\AI-Powered Pollution Intelligence(keerthi reddy)\\ml\\datasets\\hyderabad_pm25_training.csv"
+}
