@@ -1,7 +1,7 @@
-numpy>=1.26.0
+numpy==2.5.0
 pandas>=2.1.0
-scikit-learn>=1.4.0
-joblib>=1.3.0
+scikit-learn==1.9.0
+joblib==1.5.3
 requests>=2.31.0
 # Optional: if unavailable on your Python version, train.py automatically falls back to Random Forest
-xgboost>=2.0.0
+xgboost==3.5.0
